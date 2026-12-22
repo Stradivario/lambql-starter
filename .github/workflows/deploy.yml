@@ -38,7 +38,7 @@ jobs:
         run: npm run build
 
       - name: Login to GCLI
-        run: npx gcli login --ci --token ${{ secrets.GCLI_AUTH_TOKEN }} --key '' --url https://pubsub.graphql-server.com/graphql --uploadUrl https://pubsub.graphql-server.com/upload-lambda
+        run: npx gcli login --ci --token ${{ secrets.GCLI_AUTH_TOKEN }} --url https://pubsub.graphql-server.com/graphql --uploadUrl https://pubsub.graphql-server.com/upload-lambda
 
       - name: Login to project workspace
         run: npx gcli project:use 69aeeb82459996e0cf970884
